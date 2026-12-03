@@ -1,5 +1,5 @@
 
-[README.md](https://github.com/user-attachments/files/35828269/README.md)
+(https://github.com/user-attachments/files/35828269/README.md)
 <div align="center">
 
 <img src="assets/github-banner.png" alt="Chaitanya Tulluri — AI/ML Engineer | MLOps | Generative AI" width="100%" />
