@@ -3,7 +3,7 @@
 
 <img src="assets/github-banner.png" alt="Chaitanya Tulluri — AI/ML Engineer, MLOps, Generative AI" width="100%" />
 
-<a href="https://www.linkedin.com/in/chaitanya-tulluri"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/chaitanya-tulluri-507726258/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/chaitanya-949"><img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=chaitanya-949&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
 
@@ -134,7 +134,7 @@ Tool calling · Workflow orchestration · LLM applications
 
 Open to conversations about **AI/ML Engineering, MLOps, and Generative AI**.
 
-<a href="https://www.linkedin.com/in/chaitanya-tulluri">Connect on LinkedIn ↗</a>
+<a href="https://www.linkedin.com/in/chaitanya-tulluri-507726258/">Connect on LinkedIn ↗</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/chaitanya-949">Explore my repositories ↗</a>
 
